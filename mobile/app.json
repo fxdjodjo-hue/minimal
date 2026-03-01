@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "MumbleWords",
+    "slug": "mumblewords-mobile",
+    "version": "1.0.0",
+    "scheme": "mumblewords",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0f273a"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.gioda.mumblewords",
+      "buildNumber": "1"
+    },
+    "android": {
+      "package": "com.gioda.mumblewords",
+      "versionCode": 1
+    },
+    "web": {
+      "bundler": "metro",
+      "themeColor": "#f5fbff"
+    }
+  }
+}
